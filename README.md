@@ -55,3 +55,9 @@ fish and seafood, fruit, toiletries, cleaning, pet food).
   "makanan kucing ikan" goes to Lain-lain.
 - A wrong guess fixed with **Edit → ⇄**, or an item added with a section chip picked, is remembered
   on that phone. Quantities are ignored, so "ikan bilis 2 pek" and "ikan bilis" count as the same item.
+
+## Themes
+
+Tap **Theme** at the top to pick a colour: Terracotta, Pandan (green), Laut (blue), Ungu (purple),
+Jambu (pink) or Malam (dark). The choice is kept on that phone. Section headings show how many
+items are still left (e.g. "SAYUR · 5", or a tick when done).
