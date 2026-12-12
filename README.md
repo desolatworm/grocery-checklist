@@ -47,7 +47,7 @@ straight from WhatsApp or Keep.
 ## Auto-sort
 
 With **Auto-sort** on, each item goes into Sayur, Daging & Ikan, Kering & Barang or Lain-lain by name.
-The word list covers about 1,200 Malay and English grocery words, checked against real product names from Lotus's and Jaya Grocer (gula, rempah, tepung, susu, mi, tin goods,
+The word list covers about 1,200 Malay and English grocery words, checked against real product names from Lotus's and Jaya Grocer and the government's PriceCatcher item list (KPDN, data.gov.my) (gula, rempah, tepung, susu, mi, tin goods,
 fish and seafood, fruit, toiletries, cleaning, pet food).
 
 - Whole words only, so "oil" does not catch "foil". Plurals and -an forms count (eggs, sayuran).
