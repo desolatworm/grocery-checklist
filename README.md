@@ -56,6 +56,13 @@ fish and seafood, fruit, toiletries, cleaning, pet food).
 - A wrong guess fixed with **Edit → ⇄**, or an item added with a section chip picked, is remembered
   on that phone. Quantities are ignored, so "ikan bilis 2 pek" and "ikan bilis" count as the same item.
 
+## In the store
+
+- Ticked items fold into a "✓ 3 done" row under each section (tap it to show them).
+- Removing an item, removing checked items or clearing the list shows an Undo bar for 5 seconds.
+- The screen stays on while the list is open (on browsers that support it).
+- Paste a list, Uncheck all, Remove checked items and Clear whole list are in the ⋯ menu.
+
 ## Look
 
 Pandan green throughout. Section headings show how many items are still left (e.g. "SAYUR · 5",
