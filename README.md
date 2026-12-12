@@ -47,12 +47,12 @@ straight from WhatsApp or Keep.
 ## Auto-sort
 
 With **Auto-sort** on, each item goes into Sayur, Daging & Ikan, Kering & Barang or Lain-lain by name.
-The word list covers about 900 Malay and English grocery words (gula, rempah, tepung, susu, mi, tin goods,
+The word list covers about 1,200 Malay and English grocery words, checked against real product names from Lotus's and Jaya Grocer (gula, rempah, tepung, susu, mi, tin goods,
 fish and seafood, fruit, toiletries, cleaning, pet food).
 
 - Whole words only, so "oil" does not catch "foil". Plurals and -an forms count (eggs, sayuran).
 - Some words decide the section on their own: "sos tiram" and "jus oren" go to Kering & Barang,
-  "makanan kucing ikan" goes to Lain-lain.
+  "makanan kucing ikan" goes to Lain-lain. Household and personal-care words beat food words, so "lilin serai" (a candle) and "sabun limau" go to Lain-lain.
 - A wrong guess fixed with **Edit → ⇄**, or an item added with a section chip picked, is remembered
   on that phone. Quantities are ignored, so "ikan bilis 2 pek" and "ikan bilis" count as the same item.
 
